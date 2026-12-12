@@ -4,9 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aurarouter-cuda13"
-version = "0.5.81891"
+version = "0.5.13171"
 authors = [{ name = "Steven Siebert", email = "info@auracoredynamics.com" }]
-description = "CUDA 13.1 backend for AuraRouter"
+description = "CUDA 13.5 backend for AuraRouter"
 readme = "README.md"
 requires-python = ">=3.12"
 

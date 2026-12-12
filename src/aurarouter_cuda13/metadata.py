@@ -1,11 +1,11 @@
-\"\"\"Backend metadata for AuraRouter\"\"\"
+"""Backend metadata for AuraRouter"""
 
 METADATA = {
-    \"package_name\": \"aurarouter-cuda13\",
-    \"flavor\": \"CUDA 13.1\",
-    \"compute_type\": \"GPU (NVIDIA)\",
-    \"llama_cpp_build\": \"b8189\",
-    \"is_gpu\": True
+    "package_name": "aurarouter-cuda13",
+    "flavor": "CUDA 13.5",
+    "compute_type": "GPU (NVIDIA)",
+    "llama_cpp_build": "b13171",
+    "is_gpu": True
 }
 
 def get_info():
