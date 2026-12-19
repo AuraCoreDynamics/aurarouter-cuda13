@@ -2,7 +2,7 @@
 
 METADATA = {
     "package_name": "aurarouter-cuda13",
-    "flavor": "CUDA 13.5",
+    "flavor": "CUDA 13.1",
     "compute_type": "GPU (NVIDIA)",
     "llama_cpp_build": "b13171",
     "is_gpu": True

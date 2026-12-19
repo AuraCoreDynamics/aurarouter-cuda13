@@ -31,7 +31,7 @@ about:
   license: MIT
   license_family: MIT
   license_file: LICENSE
-  summary: CUDA 13.5 backend for AuraRouter
+  summary: CUDA 13.1 backend for AuraRouter
 
 extra:
   recipe-maintainers:
