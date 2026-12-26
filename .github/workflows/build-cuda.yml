@@ -28,7 +28,7 @@ permissions:
 jobs:
   build:
     name: cuda13 (${{ inputs.platform }} / sm_${{ matrix.arch }})
-    runs-on: ${{ inputs.platform == 'win-x64' && 'windows-latest' || 'ubuntu-latest' }}
+    runs-on: ${{ inputs.platform == 'win-x64' && 'windows-2022' || 'ubuntu-latest' }}
     strategy:
       fail-fast: false
       matrix:
