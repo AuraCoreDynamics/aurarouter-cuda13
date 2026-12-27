@@ -86,7 +86,7 @@ def _has_cuda_driver() -> bool:
         return False
 
 
-def _verify_non_driver_libs_loadable(extracted_dir: Path, cuda_major: int = 12) -> None:
+def _verify_non_driver_libs_loadable(extracted_dir: Path, cuda_major: int = 13) -> None:
     if sys.platform == "win32":
         lib_names = [
             f"cudart64_{cuda_major}.dll",

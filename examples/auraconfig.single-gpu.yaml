@@ -4,7 +4,7 @@ system:
   active_analyzer: aurarouter-default
 
 models:
-  local_cuda12_model:
+  local_cuda13_model:
     provider: llamacpp
     backend: aurarouter-cuda13
     model_path: "${AURAROUTER_TEST_GGUF}"
@@ -20,10 +20,10 @@ models:
 
 roles:
   router:
-    - local_cuda12_model
+    - local_cuda13_model
   coding:
-    - local_cuda12_model
+    - local_cuda13_model
   reasoning:
-    - local_cuda12_model
+    - local_cuda13_model
   reviewer:
-    - local_cuda12_model
+    - local_cuda13_model

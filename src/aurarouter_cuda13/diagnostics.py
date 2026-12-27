@@ -11,7 +11,7 @@ from typing import Any
 from . import get_bin_dir
 
 
-def _stdlib_run_cuda_diagnostic(bin_dir: Path, cuda_major: int = 12) -> dict[str, Any]:
+def _stdlib_run_cuda_diagnostic(bin_dir: Path, cuda_major: int = 13) -> dict[str, Any]:
     gpu_present = False
     driver_version = "Unknown"
     vram_total_mb = 0
@@ -66,11 +66,11 @@ def _stdlib_run_cuda_diagnostic(bin_dir: Path, cuda_major: int = 12) -> dict[str
 
 
 def run_diagnostic() -> dict[str, Any]:
-    """Verify that the NVIDIA GPU and CUDA 12 runtime library are available."""
+    """Verify that the NVIDIA GPU and CUDA 13 runtime library are available."""
     bin_dir = get_bin_dir()
     try:
         from aurarouter.backend_runtime import run_cuda_diagnostic
 
-        return run_cuda_diagnostic(bin_dir, cuda_major=12)
+        return run_cuda_diagnostic(bin_dir, cuda_major=13)
     except ImportError:
-        return _stdlib_run_cuda_diagnostic(bin_dir, cuda_major=12)
+        return _stdlib_run_cuda_diagnostic(bin_dir, cuda_major=13)
