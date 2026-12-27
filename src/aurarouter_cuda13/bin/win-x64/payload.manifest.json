@@ -1,0 +1,125 @@
+{
+  "format_version": 2,
+  "compression": "xz",
+  "platform": "win-x64",
+  "flavor": "CUDA 13.1 (sm_90)",
+  "llama_cpp_build": "b13171",
+  "bundle_sha256": "1f7c6f3238fac70f812da8aec9b1bc911058c0deca9ccfba8180df9a53dfed2f",
+  "layers": [
+    {
+      "name": "cuda-runtime",
+      "raw_bytes": 501353808,
+      "compressed_bytes": 367425172,
+      "chunks": [
+        {
+          "file": "cuda-runtime.tar.xz.00",
+          "size": 99614720,
+          "sha256": "ff5e0ef95439201fa36788163d37eca274172b13530ae2101ff46c24f6f40e33"
+        },
+        {
+          "file": "cuda-runtime.tar.xz.01",
+          "size": 99614720,
+          "sha256": "29f3e1706f9afc6cda4c384f142277b59bcf161fb46a9d27ab30b0065888711f"
+        },
+        {
+          "file": "cuda-runtime.tar.xz.02",
+          "size": 99614720,
+          "sha256": "b4c1cf2a5cba77504b04a5e5d8f20099bf638ea735119a0d1163d9260e77d11c"
+        },
+        {
+          "file": "cuda-runtime.tar.xz.03",
+          "size": 68581012,
+          "sha256": "f0ee272522ff93a868b8a37d41e055638bb269f8b7d4468d118e58a456f1f792"
+        }
+      ],
+      "files": [
+        {
+          "name": "cublas64_13.dll",
+          "size": 51572336,
+          "sha256": "ccd2f7d307ac25ba475df2236ff7ab714ad93d8af0b46ac9c1337d43993ebefa",
+          "symlink_to": null
+        },
+        {
+          "name": "cublasLt64_13.dll",
+          "size": 449240688,
+          "sha256": "8d89bcdbae43635da0068a36f098f9470f9300cd64a98d40a16f091b94a0fed9",
+          "symlink_to": null
+        },
+        {
+          "name": "cudart64_13.dll",
+          "size": 540784,
+          "sha256": "352ba4ebe61e9a3b171f357a3daf5dd15b6af4a9857673ff893bd6fd2964c075",
+          "symlink_to": null
+        }
+      ]
+    },
+    {
+      "name": "engine",
+      "raw_bytes": 97392128,
+      "compressed_bytes": 59033084,
+      "chunks": [
+        {
+          "file": "engine.tar.xz",
+          "size": 59033084,
+          "sha256": "ab39a27b63851d0973c5fc14a9d8a36a23ad0a3f60dd996f580a7611cb5c9677"
+        }
+      ],
+      "files": [
+        {
+          "name": "ggml-base.dll",
+          "size": 720384,
+          "sha256": "37d5815a655d760617ed6108e47238e5e12f1160e98d2591a9d3ace0e35d8c79",
+          "symlink_to": null
+        },
+        {
+          "name": "ggml-cpu.dll",
+          "size": 1243136,
+          "sha256": "35fecd466c6a7e0fdfdabe8b739dcad0c61c90fcd2c26586c69a479d7284fe10",
+          "symlink_to": null
+        },
+        {
+          "name": "ggml-cuda.dll",
+          "size": 70819840,
+          "sha256": "10f64ba7326410d92a6ea79ddf8fa3bdd0689e4a39d6d9fdbcde8aa29b0df4c1",
+          "symlink_to": null
+        },
+        {
+          "name": "ggml.dll",
+          "size": 61440,
+          "sha256": "6aff75f795ca7e4e74746d27628dbef444f79200584c9660e13ec8b1bc09fa5d",
+          "symlink_to": null
+        },
+        {
+          "name": "llama-common.dll",
+          "size": 9676800,
+          "sha256": "4e453894df2b59f30a8ed7cce12e261865baf0adbe5420944196001cdd5ed51e",
+          "symlink_to": null
+        },
+        {
+          "name": "llama-server-impl.dll",
+          "size": 7307776,
+          "sha256": "10002d81d6186ce27eeccffcf50442abe741b8d02687eca4301c504b01dd4cfe",
+          "symlink_to": null
+        },
+        {
+          "name": "llama-server.exe",
+          "size": 11264,
+          "sha256": "7a5f99d19875fb2b79d0580cd3ca97555b318a9a4cbc4c7f025e56535577350c",
+          "symlink_to": null
+        },
+        {
+          "name": "llama.dll",
+          "size": 3633664,
+          "sha256": "9a64ce308fc7bbe9147ede0131be5c0505117ea246ffa6d81a2fea54d8670d8a",
+          "symlink_to": null
+        },
+        {
+          "name": "mtmd.dll",
+          "size": 3917824,
+          "sha256": "1fb312f279493d7bffabdcb534543a6bd92341d0cae8a013f8325fb5035250c3",
+          "symlink_to": null
+        }
+      ]
+    }
+  ]
+}
